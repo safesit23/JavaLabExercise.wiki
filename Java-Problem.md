@@ -63,3 +63,26 @@ ID: 602 | Name=bat | scores=49.5 | Grade 'F'
 ID: 603 | Name=Cat | scores=80.5 | Grade 'A'
 
 ID: 604 | Name=Dog | scores=52.25 | Grade 'D'
+
+***
+### PART 2: STORY
+
+The SIT School program is successful. The header of school like this program very much. He wants to praise the student who get the highest scores in this school for make this school more popular. I think if you can do part 1, you can do part 2. Let’s start now !
+
+### PART 2: Create Method for find student who get the highest scores
+Create method named highestScore and return String type. Message will show named and scores of Student who get the highest scores 
+
+ตัวอย่าง OUTPUT
+
+SIT SCHOOL have 3 students.
+
+SIT INFO
+
+ID: 601 | Name=Safe | scores=98.0 | Grade 'A'
+
+ID: 602 | Name=Book | scores=89.3 | Grade 'A'
+
+ID: 603 | Name=Run | scores=95.75 | Grade 'A'
+
+
+The Student named Safe get Highest Scores = 98.0
