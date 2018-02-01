@@ -19,4 +19,47 @@ Create class Student and have details as follows:
 Create Driver Class named SitSchool and receive number of student from keyboard after that you need to receive name and scores of each students from keyboard.
  - The result will show numbers of Student in SIT SCHOOL and show data of each students.
 
-`Enter Number of Student: 4`
+Enter Number of Student: `4`
+
+
+Student1
+
+Enter Name: `Ant`
+
+Enter Scores: `68`
+
+
+Student2
+
+Enter Name: `bat`
+
+Enter Scores: `49.5`
+
+
+Student3
+
+Enter Name: `Cat`
+
+Enter Scores: `80.5`
+
+
+Student4
+
+Enter Name: `Dog`
+
+Enter Scores: `52.25`
+
+
+ตัวอย่าง OUTPUT
+
+SIT SCHOOL have 4 students.
+
+SIT INFO
+
+ID: 601 | Name=Ant | scores=68.0 | Grade 'C'
+
+ID: 602 | Name=bat | scores=49.5 | Grade 'F'
+
+ID: 603 | Name=Cat | scores=80.5 | Grade 'A'
+
+ID: 604 | Name=Dog | scores=52.25 | Grade 'D'
