@@ -1,0 +1,22 @@
+# WELCOME TO SIT SCHOOL by SAFE IT23
+### PART 1: STORY
+You are a programmer in SIT School. The header of school told you that you must create a program for our school. This program can run id and keep name and score of each Student. Another function, It can calculate grades each student. I think you can remember SIT SPACE. This one is easily than that! You need to know concept about object, if-else, and loops. Fighting for Future!
+
+### PART 1: Create a basic Array Object
+Create class Student and have details as follows:
+ - a String data named ‘name’ for the stocked’s name of student.
+ - a integer data named ‘studentId’ for the stocked’s id of student.
+ - a double data named ‘scores’ for the stocked’s scores of student.
+ - a char data named ‘grades’ for the stocked’s grades of student.
+ - a static integer data named ‘counts’ for count number of students
+ - has getter and setter Method of each data except studentId hasn’t setter method.
+ - has toString Method
+ - A constructor that creates a stock with the specific name and scores only.
+ - The studenId data is autorun from 601, 602, 603, … when you create array object.
+ - The grades data is calculare from scores. If scores >=80, grades= ‘A’. Else if scores >=70, grades= ‘B’.
+ Else if scores >=60, grades= ‘C’. Else if scores >=50, grades= ‘D’. Else if scores is under, grades = ‘F’
+
+Create Driver Class named SitSchool and receive number of student from keyboard after that you need to receive name and scores of each students from keyboard.
+ - The result will show numbers of Student in SIT SCHOOL and show data of each students.
+
+`Enter Number of Student: 4`
