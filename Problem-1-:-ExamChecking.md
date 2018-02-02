@@ -1,6 +1,4 @@
-Topic: ExamChecking
-
-Practice: Loop, Array
+Topic: ExamChecking | Practice: Condition, Loop, Array
 ***
 Write method "public static int examChecking(char[]stdAnswer,char[] solAnswer)"
 for checking answers from student.
