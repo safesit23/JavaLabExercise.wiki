@@ -1,7 +1,7 @@
 Write method "public static int examChecking(char[]stdAnswer,char[] solAnswer)"
 for checking answers from student.
 
-If it correct get 2 point/1 answer but if it wrong -1 point/answer.
+If it correct get 2 point/answer but if it wrong -1 point/answer.
 
 **LEVEL 1:**
 
