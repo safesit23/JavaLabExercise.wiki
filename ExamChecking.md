@@ -3,7 +3,7 @@ for checking answers from student.
 
 If it correct get 2 point/1 answer but if it wrong -1 point/answer.
 
-LEVEL 1:
+**LEVEL 1:**
 
 If student answers not equals solutions, returns null.
 
@@ -13,9 +13,9 @@ stdAnswer : {'A', 'B', 'C'};
 
 solAnswer = new char[] {'B', 'C', 'D', 'A', 'B'};
 
-Point = null;
+Point = `null`;
 
 
-LEVEL 2:
+**LEVEL 2:**
 
 If student answers not equals solutions, you need to check only student Answer.
