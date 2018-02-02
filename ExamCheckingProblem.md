@@ -7,14 +7,21 @@ If it correct answer get 2 point/question but if it wrong -1 point/question.
 
 If number of student answers not equals number of questions, returns -10.
 
-Example 
+Example 1:
+
+stdAnswer : {'A', 'B', 'C', 'B', 'C'};
+
+solAnswer : {'A', 'B', 'C', 'A', 'B'};
+
+Point = `4`;
+
+Example 2:
 
 stdAnswer : {'A', 'B', 'C'};
 
 solAnswer : {'B', 'C', 'D', 'A', 'B'};
 
 Point = `-10`;
-
 
 **LEVEL 2:**
 
@@ -40,6 +47,8 @@ stdAnswer : {'A', 'B', 'C'};
 solAnswer : {'B', 'B', 'C', 'A', 'B'};
 
 Point = `1`;
+
+***
 
 Test Package : https://github.com/safesit23/JavaLabExercise/blob/master/MacProINT105/test/ExamCheckingTest.java
 
