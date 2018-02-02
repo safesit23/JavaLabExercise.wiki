@@ -1,11 +1,11 @@
 Write method "public static int examChecking(char[]stdAnswer,char[] solAnswer)"
 for checking answers from student.
 
-If it correct get 2 point/answer but if it wrong -1 point/answer.
+If it correct answer get 2 point/question but if it wrong -1 point/question.
 
 **LEVEL 1:**
 
-If student answers not equals solutions, returns -10.
+If number of student answers not equals number of questions, returns -10.
 
 Example 
 
@@ -18,7 +18,7 @@ Point = `-10`;
 
 **LEVEL 2:**
 
-If student answers not equals solutions, you need to check only student Answer.
+If number of student answers not equals number of questions, you need to check only number of student Answer.
 
 Example 
 
@@ -30,8 +30,8 @@ Point = `3`;
 
 **LEVEL 3:**
 
-If student answers not equals solutions, you need to check student Answer and 
--1/question that student not answer.
+If number of student answers not equals number of questions, you need to check number of student Answers and 
+question that not answer get -1/question.
 
 Example 
 
