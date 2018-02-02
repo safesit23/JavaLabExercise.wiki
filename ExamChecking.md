@@ -11,7 +11,7 @@ Example
 
 stdAnswer : {'A', 'B', 'C'};
 
-solAnswer = new char[] {'B', 'C', 'D', 'A', 'B'};
+solAnswer : {'B', 'C', 'D', 'A', 'B'};
 
 Point = `-10`;
 
@@ -24,6 +24,6 @@ Example
 
 stdAnswer : {'A', 'B', 'C'};
 
-solAnswer = new char[] {'B', 'B', 'C', 'A', 'B'};
+solAnswer : {'B', 'B', 'C', 'A', 'B'};
 
 Point = `3`;
