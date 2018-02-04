@@ -1,6 +1,6 @@
 # WELCOME TO SIT SCHOOL by SAFE IT23
 ### PART 1: STORY
-You are a programmer in SIT School. The header of school told you that you must create a program for our school. This program can run id and keep name and score of each Student. Another function, It can calculate grades each student. I think you can remember SIT SPACE. This one is easily than that! You need to know concept about object, if-else, and loops. Fighting for Future!
+After SitSpace is successful. The header of SitSpace have project named "S2S" for find student to be a new generation of SitSpace. You are a programmer in S2S. He told you that you must create a program for our school. This program can run id and keep name and score of each Student. Another function, It can calculate grades each student. I think you can remember SIT SPACE. This one is easily than that! You need to know concept about object, if-else, and loops. Fighting for Future!
 
 ### PART 1: Create a basic Array Object
 Create class Student and have details as follows:
@@ -16,7 +16,7 @@ Create class Student and have details as follows:
  - The grades data is calculare from scores. If scores >=80, grades= ‘A’. Else if scores >=70, grades= ‘B’.
  Else if scores >=60, grades= ‘C’. Else if scores >=50, grades= ‘D’. Else if scores is under, grades = ‘F’
 
-Create Driver Class named SitSchool and receive number of student from keyboard after that you need to receive name and scores of each students from keyboard.
+Create Driver Class named StudentTest and receive number of student from keyboard after that you need to receive name and scores of each students from keyboard.
  - The result will show numbers of Student in SIT SCHOOL and show data of each students.
 
 Enter Number of Student: `4`
@@ -86,3 +86,11 @@ ID: 603 | Name=Run | scores=95.75 | Grade 'A'
 
 
 The Student named Safe get Highest Scores = 98.0
+
+***
+### PART 3: STORY
+
+
+
+### PART 3: Create Aggregation
+
