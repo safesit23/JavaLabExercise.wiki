@@ -1,4 +1,5 @@
-# WELCOME TO SIT SCHOOL by SAFE IT23
+# WELCOME TO S2S (SitSpace To School)
+by Safe_IT23
 ### PART 1: STORY
 After SitSpace is successful. The header of SitSpace have project named "S2S" for find student to be a new generation of SitSpace. You are a programmer in S2S. He told you that you must create a program for our school. This program can run id and keep name and score of each Student. Another function, It can calculate grades each student. I think you can remember SIT SPACE. This one is easily than that! You need to know concept about object, if-else, and loops. Fighting for Future!
 
@@ -93,4 +94,3 @@ The Student named Safe get Highest Scores = 98.0
 
 
 ### PART 3: Create Aggregation
-
