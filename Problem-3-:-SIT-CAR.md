@@ -1,6 +1,6 @@
-use: Aggregation, Array, Object
+### Practice: Aggregation, Array, Object
 
-**Car Class**
+Car Class
 
 - type : char, name : String, color : String, price : int
 
