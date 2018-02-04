@@ -52,6 +52,6 @@ Point = `1`;
 
 ***
 
-Test Package : https://github.com/safesit23/JavaLabExercise/blob/master/MacProINT105/test/ExamCheckingTest.java
+Test Package : https://github.com/safesit23/JavaLabExercise/blob/master/00JavaProblem/ExamCheckingTest.java
 
-Key : https://github.com/safesit23/JavaLabExercise/blob/master/MacProINT105/src/macproint105/ExamChecking.java
+Key : https://github.com/safesit23/JavaLabExercise/blob/master/00JavaProblem/ExamChecking.java
