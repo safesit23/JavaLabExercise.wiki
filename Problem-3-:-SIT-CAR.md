@@ -4,4 +4,6 @@ use: Aggregation, Array, Object
 
 - type : char, name : String, color : String, price : int
 
-NOT FINISHED...
+***
+
+### NOT FINISHED...
