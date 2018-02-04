@@ -3,7 +3,7 @@
 Write method "public static int examChecking(char[]stdAnswer,char[] solAnswer)"
 for checking answers from student.
 
-If it correct answer get 2 point/question but if it wrong -1 point/question.
+If student answer correct get 2 point/question but if it wrong -1 point/question.
 
 **LEVEL 1:**
 
@@ -27,7 +27,7 @@ Point = `-10`;
 
 **LEVEL 2:**
 
-If number of student answers not equals number of questions, you need to check only number of student Answer.
+If number of student answers not equals number of questions, you need to _check only_ number of student Answer.
 
 Example 
 
@@ -52,6 +52,6 @@ Point = `1`;
 
 ***
 
-Test Package : https://github.com/safesit23/JavaLabExercise/blob/master/00JavaProblem/ExamCheckingTest.java
+Test Package for Level 3 : https://github.com/safesit23/JavaLabExercise/blob/master/00JavaProblem/ExamCheckingTest.java
 
 Key : https://github.com/safesit23/JavaLabExercise/blob/master/00JavaProblem/ExamChecking.java
