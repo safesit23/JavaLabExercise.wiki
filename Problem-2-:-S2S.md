@@ -97,3 +97,8 @@ Create class Room and have details as follows:
  - a integer data named ‘room’ for the stocked’s number room.
  - a static integer data named ‘countsRoom’ for count number of room.
  - a method has header: "public String[] topFive()"
+
+***
+KEY Student: https://github.com/safesit23/JavaLabExercise/blob/master/INT105/src/Array/Student.java
+
+KEY SitStudent: https://github.com/safesit23/JavaLabExercise/blob/master/INT105/src/Array/SitStudent.java
