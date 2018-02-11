@@ -89,8 +89,11 @@ ID: 603 | Name=Run | scores=95.75 | Grade 'A'
 The Student named Safe get Highest Scores = 98.0
 
 ***
-### PART 3: STORY
-
-
 
 ### PART 3: Create Aggregation
+Create class Room and have details as follows:
+ - a Student Array data named ‘std’ for the stocked’s Student.
+ - a String data named 'teacher' for the stocked's name of teacher.
+ - a integer data named ‘room’ for the stocked’s number room.
+ - a static integer data named ‘countsRoom’ for count number of room.
+ - a method has header: "public String[] topFive()"
