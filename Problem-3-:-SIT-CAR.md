@@ -1,4 +1,4 @@
-### Practice: Aggregation, Array, Object
+### Practice: Inheritance
 
 Car Class
 
