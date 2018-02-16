@@ -92,6 +92,7 @@ The Student named Safe get Highest Scores = 98.0
 
 ### PART 3: Create Aggregation
 (Use Student from Part1 to create Aggregation)
+
 Create class Room and have details as follows:
  - a Student Array data named ‘std’ for the stocked’s Student.
  - a String data named 'teacher' for the stocked's name of teacher.
