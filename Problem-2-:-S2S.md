@@ -91,12 +91,23 @@ The Student named Safe get Highest Scores = 98.0
 ***
 
 ### PART 3: Create Aggregation
+(Use Student from Part1 to create Aggregation)
 Create class Room and have details as follows:
  - a Student Array data named ‘std’ for the stocked’s Student.
  - a String data named 'teacher' for the stocked's name of teacher.
  - a integer data named ‘room’ for the stocked’s number room.
+ - a integer data named 'point' for the stocked's point of room.
  - a static integer data named ‘countsRoom’ for count number of room.
- - a method has header: "public String[] topFive()"
+ - has method getter, setter and toString of each data.
+ - a method: "public String topStudent()" will show name of student that get highest score
+ - a method: "public int getA()" will show number of Student that get grades A. (Adapt from Part2)
+
+Create class Secondary and have details as follows:
+ - a Room Array data named ‘room’ for the stocked’s Room.
+ - a integer data named 'level' for the stocked's Level.
+ - a method: "public String topRoom()" will show room and point which room get highest point
+ - a method: "public void addPoint(Room room[i],int point)" will add point to room[i]
+ - a method: "public void minusPoint(Room room[i],int point)" will minus point to room[i]
 
 ***
 KEY Student: https://github.com/safesit23/JavaLabExercise/blob/master/INT105/src/Array/Student.java
