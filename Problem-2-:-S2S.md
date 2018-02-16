@@ -95,7 +95,7 @@ The Student named Safe get Highest Scores = 98.0
 
 Create class Room and have details as follows:
  - a Student Array data named ‘std’ for the stocked’s Student.
- - a String data named 'teacher' for the stocked's name of teacher.
+ - a String data named 'teacher' for the stocked's name of teacher. (Will use in Part4)
  - a integer data named ‘room’ for the stocked’s number room.
  - a integer data named 'point' for the stocked's point of room.
  - a static integer data named ‘countsRoom’ for count number of room.
@@ -109,6 +109,11 @@ Create class Secondary and have details as follows:
  - a method: "public String topRoom()" will show room and point which room get highest point
  - a method: "public void addPoint(Room room[i],int point)" will add point to room[i]
  - a method: "public void minusPoint(Room room[i],int point)" will minus point to room[i]
+
+***
+### PART 4: Create Inheritance
+(You need to keep Student, Room and Secondary for the future! This time we will create new Class)
+
 
 ***
 KEY Student: https://github.com/safesit23/JavaLabExercise/blob/master/INT105/src/Array/Student.java
