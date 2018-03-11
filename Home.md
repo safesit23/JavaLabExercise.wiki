@@ -1,1 +1,6 @@
-Welcome to the JavaLabExercise wiki!
+ใน Wiki นี้จะลงโจทย์แบบฝึกหัดต่างๆ สำหรับการฝึกฝน
+
+### UPDATE ล่าสุด : **Problem 4 Trainner App**
+https://github.com/safesit23/JavaLabExercise/wiki/Problem-4-:-TrainerApp
+
+อ่านสรุป Adv OOP และ Array ได้ที่ https://github.com/safesit23/JavaLabExercise/blob/master/Advanced%20OOP%20Concept(bySafeIT23).pdf
