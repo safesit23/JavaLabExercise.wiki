@@ -52,6 +52,6 @@ Point = `1`;
 
 ***
 
-Test Package for Level 3 : https://github.com/safesit23/JavaLabExercise/blob/master/00JavaProblem/ExamCheckingTest.java
+Test Package for Level 3 : https://github.com/safesit23/JavaLabExercise/blob/master/00JavaProblem/Problem%201/ExamCheckingTest.java
 
-Key : https://github.com/safesit23/JavaLabExercise/blob/master/00JavaProblem/ExamChecking.java
+Key : https://github.com/safesit23/JavaLabExercise/blob/master/00JavaProblem/Problem%201/ExamChecking.java
