@@ -7,9 +7,9 @@ https://github.com/safesit23/JavaLabExercise/blob/master/00JavaProblem/Practice%
 
 
 
-## TestCase (2Part)
+## TestCase (แบ่งเป็น 2 Part)
 https://github.com/safesit23/JavaLabExercise/tree/master/00JavaProblem/Problem4/TestCase
 
 
-## KEY
+## KEY (7 Class)
 https://github.com/safesit23/JavaLabExercise/tree/master/00JavaProblem/Problem4/KeyTrainerApp
