@@ -8,7 +8,7 @@ https://github.com/safesit23/JavaLabExercise/blob/master/00JavaProblem/Practice%
 
 
 ## TestCase
-ComingSoon...
+https://github.com/safesit23/JavaLabExercise/blob/master/00JavaProblem/Problem4/TestCase/TestTrainerApp.java
 
 
 ## KEY
