@@ -7,8 +7,8 @@ https://github.com/safesit23/JavaLabExercise/blob/master/00JavaProblem/Practice%
 
 
 
-## TestCase
-https://github.com/safesit23/JavaLabExercise/blob/master/00JavaProblem/Problem4/TestCase/TestTrainerApp.java
+## TestCase (2Part)
+https://github.com/safesit23/JavaLabExercise/tree/master/00JavaProblem/Problem4/TestCase
 
 
 ## KEY
