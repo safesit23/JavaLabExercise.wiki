@@ -1,6 +1,6 @@
 ใน Wiki นี้จะลงโจทย์แบบฝึกหัดต่างๆ สำหรับการฝึกฝน
 
-### UPDATE โจทย์ล่าสุด : SIT PhoneBook **
+### UPDATE โจทย์ล่าสุด : SIT PhoneBook, Exception, GUI **
 PROBLEM 5 (KEY):
 https://github.com/safesit23/JavaLabExercise/tree/master/MacProINT105/src/SitPhoneBook
 
