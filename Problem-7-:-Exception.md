@@ -6,7 +6,6 @@ KEY:
 https://github.com/safesit23/JavaLabExercise/blob/master/MacProINT105/src/NotANumberException.java
 https://github.com/safesit23/JavaLabExercise/blob/master/MacProINT105/src/TestException.java
 
-***
 
 ### 7.2. OddNumberException
 เขียนโปรแกรมรับข้อความผ่าน Keyboard เพื่อรับตัวเลขแบบวนลูป โดยถ้าตรวจสอบเจอตัวเลขคี่ให้เป็นปัญหา OddNumberException
