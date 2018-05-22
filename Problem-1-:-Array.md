@@ -1,3 +1,4 @@
+## ExamChecking
 ### Practice: Condition, Loop, Array
 
 Write method "public static int examChecking(char[]stdAnswer,char[] solAnswer)"
