@@ -14,3 +14,6 @@ create table PhoneBook(
 telephone varchar(10), nickname varchar(50), gen integer,
 primary key(telephone)
 );
+
+KEY:
+https://github.com/safesit23/JavaLabExercise/tree/master/MacProINT105/src/SitPhoneBook
